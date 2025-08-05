@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="si">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MANULA DRIVING SCHOOL</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+<body>
+    <header class="main-header">
+       
+        <nav class="navbar">
+            <div class="logo">MANULA <span>DRIVING SCHOOL - KEKIRAWA</span></div>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="about.html">ABOUT US</a></li>
+                <li><a href="services.html">SERVICES</a></li>
+                <li><a href="prices.html">PRICES</a></li>
+                <li><a href="#">Apply Now</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="driving-signs-section">
+        <h1>Restrictive Signs</h1>
+
+        <div class="signs-grid">
+            <div class="sign-card">
+                <img src="restrictive/end of speed limit.png" alt="aend of speed limit">
+            </div>
+            <div class="sign-card">
+                <img src="restrictive/hegiht limit.png" alt="hegiht limit">
+            </div>
+            <div class="sign-card">
+                <img src="restrictive/vehical within bulit up areas expcept for.png"
+                    alt="vehical within bulit up areas expcept for">
+            </div>
+            <div class="sign-card">
+                <img src="restrictive/weight limit on one Axle.png" alt="weight limit on one Axle">
+            </div>
+            <div class="sign-card">
+                <img src="restrictive/weight limit.png" alt="weight limit">
+            </div>
+            <div class="sign-card">
+                <img src="restrictive/width limit.png" alt="width limit">
+            </div>
+        </div>
+
+    </main>
+
+ 
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section footer-brand">
+                <h2>MANULA<span class="highlight">LEARNERS</span></h2>
+                <div class="contact-info">
+                    <p><i class="fas fa-map-marker-alt"></i> 24/1, Yakalla Road, Kekirawa.</p>
+                    <p><i class="fas fa-phone"></i> 076 638 4113</p>
+                    <p><i class="fas fa-mobile-alt"></i> 071 277 0041</p>
+                    <p><i class="fas fa-envelope"></i> manulalearners@gmail.com</p>
+                    <p><i class="fas fa-registered"></i> Reg.No: DS 1214</p>
+                </div>
+            </div>
+
+            <div class="footer-section footer-branch-info">
+                <h3>Kekirawa Branch</h3>
+                <div class="branch-details">
+                    <p>24/1,</p>
+                    <p>Yakalla Road,</p>
+                    <p>Kekirawa.</p>
+                    <p>071 277 0041</p>
+                    <p>Reg.No: DS 1214</p>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Manula Learners</p>
+        </div>
+    </footer>
+
+    <body>
+        <style>
+        /* General Body Styles */
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4; 
+            color: #333;
+               /* BACKGROUND IMAGE FOR THE ENTIRE PAGE */
+            background-image: url('banner 2.jpg'); 
+            background-size: cover; 
+            background-position: center center; 
+            background-repeat: no-repeat; 
+            background-attachment: fixed; 
+            min-height: 100vh; 
+            overflow-x: hidden;
+        }
+
+        a{
+            text-decoration: none;
+        }
+        
+        /* Header Section */
+       .main-header {
+            background-color: #fff;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            padding: 0; 
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 25px;
+            max-width: 1300px; 
+            margin: 0 auto;
+        }
+
+        .navbar .logo {
+            font-size: 25px;
+            font-weight: bold;
+            color: #5e3d05; 
+        }
+
+        .navbar .logo span {
+            color: #213c04; /
+        }
+
+   
+        .nav-links {
+            display: flex; 
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        .nav-links li {
+            margin-left: 20px;
+        }
+
+        .nav-links a {
+            color: #79500a; /* Teal color for links */
+            font-weight: bold;
+            transition: color 0.3s ease;
+            text-transform: uppercase;
+            font-size: 15px;
+        }
+
+        .nav-links a:hover {
+            color: #c9cd05; 
+        }
+
+        /* Main Content - Driving Signs Section */
+        .driving-signs-section {
+            padding: 40px 20px;
+            max-width: 1200px;
+            margin: 20px auto;
+            background-color: #fff;
+            text-align: center;
+        }
+
+        .driving-signs-section h1 {
+            color: #7d5b0b;
+            margin-bottom: 30px;
+            font-size: 32px;
+        }
+
+        .signs-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); 
+            gap: 25px; 
+            justify-content: center; 
+        }
+
+        .sign-card {
+            background-color: #e2e1e7;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .sign-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+        }
+
+        .sign-card img {
+            max-width: 100%;
+            height: auto;
+            margin-bottom: 0; 
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+    /* Footer Section */
+        .footer {
+            background-color: #333;
+            color: #050303;
+            padding: 40px 20px;
+            font-family: Arial, sans-serif;
+            margin-top: 50px;
+        }
+
+        .footer-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .footer-section {
+            flex: 1;
+            min-width: 280px;
+            margin: 20px;
+            padding: 20px;
+            background-color: #bbb5b5;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        .footer-brand h2 {
+            color: #7d4d04; /* Yellow */
+            font-size: 28px;
+            margin-bottom: 20px;
+        }
+
+        .footer-brand .highlight {
+            color: #fffdfd;
+        }
+
+        .contact-info p {
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+        }
+
+        .contact-info i {
+            margin-right: 10px;
+            color: #684004;
+        }
+
+        .footer-branch-info h3 {
+            color: #764804;
+            font-size: 22px;
+            margin-bottom: 15px;
+        }
+
+        .branch-details p {
+            margin-bottom: 8px;
+        }
+
+        .footer-bottom {
+            text-align: center; 
+            color: #131111;
+            padding-top: 20px;
+            border-top: 1px solid #555;
+            margin-top: 30px;
+        }
+
+        .footer-bottom .highlight {
+            color: #8b500ce4;
+        }
+
+        /* Responsive Adjustments */
+        @media (max-width: 768px) {
+            .top-bar {
+                flex-direction: column;
+            
+            }
+
+            .driving-signs-section {
+                padding: 20px 10px;
+            }
+
+            .signs-grid {
+                grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+                gap: 15px;
+            }
+
+            .sign-card img {
+                max-height: 120px; /* Adjust for smaller screens */
+            }
+
+            .footer-container {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .footer-section {
+                margin: 15px 0;
+                width: 90%;
+                min-width: unset;
+            }
+
+            .footer-bottom {
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+    </body>
+</html>
